@@ -1,0 +1,30 @@
+  @media only screen and (min-width: 1200px) {
+#carousel-example-generic img {
+position: relative;
+top: 2px;
+}
+}
+#carousel-example-generic img {
+width: 1440px;
+margin: 0 auto;
+max-width: 100%;
+}
+
+
+.slider {
+background-color: rgba(0,0,0, 95%);
+}
+
+#carousel-example-generic.home .item, #carousel-example-generic.home .item > div {
+
+max-width: 1440px;
+margin: 0 auto;
+overflow: hidden;
+}
+#carousel-example-generic .carousel-inner {
+max-width: 1440px!important;
+margin: 0 auto;
+overflow: hidden;
+}
+
+ 
